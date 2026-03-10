@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Text editing in JS</h1>
+    <script>
+        var mytext = "LeTTeRs ArE FuN!";
+        document.write(mytext.toUpperCase());
+        document.write("<br>");
+        document.write(mytext.toLowerCase());
+        document.write("<br>");
+        document.write(mytext.startsWith("L"));
+        document.write("<br>");
+
+        var mytext2 = "general text";
+        var mytext3 = new RegExp("general");
+        var mytext4 = mytext3.test(mytext2);
+        document.write(mytext4);
+    </script>
+</body>
+</html>
